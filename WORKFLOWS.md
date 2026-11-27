@@ -45,7 +45,7 @@ file > Copy as path). Add your own project's folder conventions to `sites\`.
 | "Wrap this screenshot from TBC / Civil 3D / Bluebeam in our title block" | `sheetwrap` |
 | "This PDF is huge, shrink it" | `pdf-compress` |
 | "Remove duplicate points from this CSV" | `Deduplicate csv` |
-| "Clean up duplicate rasters in the TBC projects" | `tbc-raster-dedup` |
+| "Inspect raster paths referenced by TBC `.vce` projects" *(note: repointing/dedup breaks orthophotos in TBC — read-only inspection only)* | `tbc-raster-dedup` |
 | Sync files to/from a data collector | `sync datacollector` (Windows app) |
 
 ## Something not on this list

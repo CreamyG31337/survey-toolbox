@@ -36,7 +36,7 @@ See [TOOLS.md](TOOLS.md) for how to run each tool and [WORKFLOWS.md](WORKFLOWS.m
 - **`pdf-compress`** — Recompress bloated images inside PDFs
 - **`pdf extractor`** — Standalone CLI to extract workpoint tables from drawing PDFs via Anthropic or any OpenAI-compatible vision API (OpenAI, OpenRouter, Z.AI, local Ollama). *(Tip: inside Antigravity or Claude Code, the agent can also just render the PDF page and read the table directly with its own vision — no separate API key needed.)*
 - **`Deduplicate csv`** (`pnez-dedupe`) — Deduplicate PNEZ/PENZ survey CSVs
-- **`tbc-raster-dedup`** — Deduplicate and consolidate rasters referenced across TBC `.vce` projects
+- **`tbc-raster-dedup`** *(experimental / broken for orthophotos)* — Inspect/deduplicate rasters referenced across TBC `.vce` projects (read-only commands work, but repointed orthophotos stop displaying in TBC; PRs welcome!)
 - **`tbc-macros`** — Point cloud macros for Trimble Business Center
 - **`sync datacollector`** — Windows GUI to sync design/export files with Trimble data collectors and tablets
 

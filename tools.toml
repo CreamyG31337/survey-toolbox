@@ -65,7 +65,7 @@ status = "active"
 [tbc-raster-dedup]
 dir = "tbc-raster-dedup"
 repo = "https://github.com/CreamyG31337/tbc-raster-dedup.git"
-ref = "2d50582"
+ref = "89edf8c"
 tests = "tests"
 status = "active"
 
