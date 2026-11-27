@@ -9,7 +9,7 @@ file > Copy as path). Add your own project's folder conventions to `sites\`.
 |---|---|
 | "What survey data do we have around this area from last week?" | file-finder index (`index.html`) |
 | "How do I do <X> in TBC?" | tbc-help skill (TBC Help, searchable) |
-| "Pull the workpoint table off drawing C-0123" | pdf extractor (paid vision API — needs your own API key) |
+| "Pull the workpoint table off drawing C-0123" | agent's own vision (or standalone `pdf extractor` with Anthropic / OpenAI-compatible API) |
 
 ## Surfaces (LandXML)
 
@@ -42,7 +42,7 @@ file > Copy as path). Add your own project's folder conventions to `sites\`.
 
 | Ask | Uses |
 |---|---|
-| "Wrap this screenshot/report in our title block" | `sheetwrap` |
+| "Wrap this screenshot from TBC / Civil 3D / Bluebeam in our title block" | `sheetwrap` |
 | "This PDF is huge, shrink it" | `pdf-compress` |
 | "Remove duplicate points from this CSV" | `Deduplicate csv` |
 | "Clean up duplicate rasters in the TBC projects" | `tbc-raster-dedup` |

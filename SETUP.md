@@ -67,7 +67,7 @@ Clone this repo and run:
 ## Optional extras
 
 - **CloudCompare** (needed for `surfpatch cfmap` cut/fill wall sheets and point-cloud CLI): download portable CloudCompare 2.14, unzip under `cloudcompare\CloudCompare_v2.14..._bin_x64\` (or set `CLOUDCOMPARE_EXE`, or set `cloudcompare_share` in `site.toml`).
-- **`pdf extractor` (vision API):** sends drawing pages to a paid LLM vision API (`ANTHROPIC_API_KEY` or `OPENAI_API_KEY`). Set your own API key as an environment variable; never commit keys.
+- **`pdf extractor` (optional standalone vision CLI):** supports Anthropic (`ANTHROPIC_API_KEY`) or any OpenAI-compatible vision endpoint (`--provider openai-compatible` with `OPENAI_API_KEY` + `OPENAI_BASE_URL`, e.g. OpenAI, OpenRouter, Z.AI, or local Ollama). If you're already in Antigravity or Claude Code, the agent can just render the PDF page and read the table with its own vision — no separate API key needed. Never commit API keys.
 - **Claude Code skills link:** `New-Item -ItemType Junction -Path .claude\skills -Target .agents\skills`
 
 ## Staying up to date
