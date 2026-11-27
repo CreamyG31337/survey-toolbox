@@ -33,6 +33,7 @@ See [TOOLS.md](TOOLS.md) for how to run each tool and [WORKFLOWS.md](WORKFLOWS.m
 - **`sheetwrap`** — Wrap any PDF report or screenshot (from TBC, Civil 3D, Bluebeam, etc.) in a title block sheet without touching embedded images; also used internally by `surfpatch cfmap`
 - **`file-finder`** (`landxml-survey-index`) — Index survey files (LandXML, LAZ, GeoTIFF, CSV) into a sortable HTML map/report
 - **`check georef`** — Point-to-plane ICP and georeferencing checks for clouds/surfaces
+- **`cloud-inpaint`** — Remove RGB "color ghosts" (people/vehicles painted onto walls/ground during photo capture) from colorized `.las`/`.laz` clouds without touching XYZ geometry; includes a browser Magic-Wand/Brush GUI, 2 km² streaming ROI zoom, and Photoshop `apply-image` round-trip
 - **`pdf-compress`** — Recompress bloated images inside PDFs
 - **`pdf extractor`** — Standalone CLI to extract workpoint tables from drawing PDFs via Anthropic or any OpenAI-compatible vision API (OpenAI, OpenRouter, Z.AI, local Ollama). *(Tip: inside Antigravity or Claude Code, the agent can also just render the PDF page and read the table directly with its own vision — no separate API key needed.)*
 - **`Deduplicate csv`** (`pnez-dedupe`) — Deduplicate PNEZ/PENZ survey CSVs

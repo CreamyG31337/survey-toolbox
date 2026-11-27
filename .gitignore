@@ -3,6 +3,7 @@
 
 # ---- tool repos (cloned by _hub\sync.py from tools.toml)
 /check georef/
+/cloud-inpaint/
 /Deduplicate csv/
 /file-finder/
 /pdf extractor/

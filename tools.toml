@@ -82,3 +82,10 @@ repo = "https://github.com/CreamyG31337/sync-datacollector.git"
 ref = "173b055"
 tests = ""
 status = "active"
+
+[cloud-inpaint]
+dir = "cloud-inpaint"
+repo = "https://github.com/CreamyG31337/cloud-inpaint.git"
+ref = "d4f4b4b"
+tests = "tests"
+status = "active"

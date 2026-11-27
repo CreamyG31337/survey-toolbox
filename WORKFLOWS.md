@@ -36,6 +36,7 @@ file > Copy as path). Add your own project's folder conventions to `sites\`.
 | "Cut/fill sheets of this wall scan against design" | `surfpatch cfmap` + CloudCompare |
 | "Does this scan line up with that one / with the surface?" | `check georef` |
 | "Clip this LAZ to this area" | `surfpatch.io.clip_las` |
+| "Remove a person/vehicle ghost painted onto the RGB colors of this point cloud" | `cloud-inpaint` (browser Magic-Wand GUI or `apply-image`) |
 | Clean / best-fit point clouds inside TBC | `tbc-macros` (Point Cloud Tools ribbon) |
 
 ## Sheets, PDFs, files
