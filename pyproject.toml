@@ -23,6 +23,7 @@ dependencies = [
     "rxlkit",
     "sheetwrap",
     "surfpatch",
+    "cloud-inpaint",
     # numerics / geometry
     "numpy",
     "scipy",
@@ -66,3 +67,4 @@ required-version = "==0.12.16"
 rxlkit = { path = "rxlkit", editable = true }
 sheetwrap = { path = "sheetwrap", editable = true }
 surfpatch = { path = "surfpatch", editable = true }
+cloud-inpaint = { path = "cloud-inpaint", editable = true }

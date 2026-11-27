@@ -9,21 +9,21 @@
 [rxlkit]
 dir = "rxlkit"
 repo = "https://github.com/CreamyG31337/rxlkit.git"
-ref = "d05b903"
+ref = "fa775a2"
 tests = "tests"
 status = "active"
 
 [surfpatch]
 dir = "surfpatch"
 repo = "https://github.com/CreamyG31337/surfpatch.git"
-ref = "9951923"
+ref = "b547f83"
 tests = "tests"
 status = "active"
 
 [sheetwrap]
 dir = "sheetwrap"
 repo = "https://github.com/CreamyG31337/sheetwrap.git"
-ref = "a452785"
+ref = "05246a6"
 tests = "tests"
 status = "active"
 
