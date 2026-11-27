@@ -1,0 +1,84 @@
+# Shared public survey tools. _hub\sync.py reads this file.
+#
+#   dir     folder under the hub root (pyproject.toml, TOOLS.md and tests use these names)
+#   repo    git URL
+#   ref     commit or tag everyone on the stable branch gets. Moved forward with `_hub\sync.py --pin`.
+#   tests   path inside the tool for _hub\test_all.py ("" = no tests)
+#   status  "active" | "deprecated" | "retired"
+
+[rxlkit]
+dir = "rxlkit"
+repo = "https://github.com/CreamyG31337/rxlkit.git"
+ref = "d05b903"
+tests = "tests"
+status = "active"
+
+[surfpatch]
+dir = "surfpatch"
+repo = "https://github.com/CreamyG31337/surfpatch.git"
+ref = "9951923"
+tests = "tests"
+status = "active"
+
+[sheetwrap]
+dir = "sheetwrap"
+repo = "https://github.com/CreamyG31337/sheetwrap.git"
+ref = "a452785"
+tests = "tests"
+status = "active"
+
+[file-finder]
+dir = "file-finder"
+repo = "https://github.com/CreamyG31337/landxml-survey-index.git"
+ref = "a0f9964"
+tests = "tests"
+status = "active"
+
+[check-georef]
+dir = "check georef"
+repo = "https://github.com/CreamyG31337/check-georef.git"
+ref = "f1babbf"
+tests = "tests"
+status = "active"
+
+[pdf-extractor]
+dir = "pdf extractor"
+repo = "https://github.com/CreamyG31337/pdf-extractor.git"
+ref = "470da61"
+tests = ""
+status = "active"
+
+[pdf-compress]
+dir = "pdf-compress"
+repo = "https://github.com/CreamyG31337/pdf-compress.git"
+ref = "e0f14b2"
+tests = "tests"
+status = "active"
+
+[pnez-dedupe]
+dir = "Deduplicate csv"
+repo = "https://github.com/CreamyG31337/pnez-dedupe.git"
+ref = "4f07e23"
+tests = "tests"
+status = "active"
+
+[tbc-raster-dedup]
+dir = "tbc-raster-dedup"
+repo = "https://github.com/CreamyG31337/tbc-raster-dedup.git"
+ref = "2d50582"
+tests = "tests"
+status = "active"
+
+[tbc-macros]
+dir = "tbc-macros"
+repo = "https://github.com/CreamyG31337/tbc-macros.git"
+ref = "761a0e7"
+tests = "tests/test_synthetic.py"
+status = "active"
+
+[sync-datacollector]
+dir = "sync datacollector"
+repo = "https://github.com/CreamyG31337/sync-datacollector.git"
+ref = "173b055"
+tests = ""
+status = "active"

@@ -1,0 +1,9 @@
+# Copy this file to site.toml and fill in your company/project details.
+# Tools (sheetwrap, surfpatch, ...) walk up from the job folder until they find site.toml.
+# If site.toml is absent, tools fall back to "COMPANY" with no logo.
+company = "YOUR COMPANY"
+project = "Example Project"
+project_number = "0000"
+# Path to a vector logo (SVG/PDF/AI) or an environment variable like "${SHEETWRAP_LOGO}".
+logo = ""
+crs = "NAD83(CSRS) / UTM zone 10N"

@@ -1,0 +1,49 @@
+# survey-toolbox: shared AI survey workspace.
+# Not tracked: tool repos (own git repos, listed in tools.toml), site.toml, data, environments, personal config.
+
+# ---- tool repos (cloned by _hub\sync.py from tools.toml)
+/check georef/
+/Deduplicate csv/
+/file-finder/
+/pdf extractor/
+/pdf-compress/
+/rxlkit/
+/sheetwrap/
+/surfpatch/
+/sync datacollector/
+/tbc-macros/
+/tbc-raster-dedup/
+/cloudcompare/
+/tbc-help/
+
+# ---- site-specific / personal (never committed to the public hub)
+/site.toml
+/CLAUDE.local.md
+/AGENTS.local.md
+/tools.local.toml
+/SESSIONS.md
+/.claude/settings.local.json
+/.claude/settings.json
+/.claude/skills
+/.mcp.json
+/.vscode/
+/.github/copilot-instructions.md
+/graphify-out/
+/.graphifyignore
+
+# ---- environments and caches
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# ---- skill content built from vendor material (rebuilt locally from each person's licensed install)
+.agents/skills/*/references/
+
+# ---- local jobs and site notes (keep your private project work untracked here, or in your own private hub)
+/jobs/*
+!/jobs/README.md
+/sites/*
+!/sites/README.md

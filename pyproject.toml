@@ -1,0 +1,68 @@
+# Shared Python environment for everything under C:\Projects (tools + jobs).
+# One venv: C:\Projects\.venv  (Python 3.13, uv-managed).
+#
+#   Rebuild / update:   uv sync            (run in C:\Projects)
+#   Run anything:       C:\Projects\.venv\Scripts\python.exe <script.py>
+#   Add a package:      uv add <pkg>        (then commit pyproject.toml + uv.lock in the hub repo)
+#   New PC / update:    python _hub\sync.py (clones the tools in tools.toml first, then runs uv sync)
+#
+# rxlkit and sheetwrap are installed EDITABLE from their own folders, so edits there take
+# effect immediately and `import rxlkit` works from any job script. Each tool still keeps
+# its own pyproject.toml so its GitHub repo works standalone.
+# Script-only tools (file-finder, pdf-compress, check georef, tbc-raster-dedup, ...) need
+# no install: run their .py with this venv's python. See TOOLS.md.
+# NOT covered: tbc-macros/PointCloudTools macros run inside TBC's own Python (clr/wpf);
+# only their tests/ and training scripts use this venv.
+
+[project]
+name = "projects-toolbox"
+version = "0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    # our own tools (editable, see [tool.uv.sources])
+    "rxlkit",
+    "sheetwrap",
+    "surfpatch",
+    # numerics / geometry
+    "numpy",
+    "scipy",
+    "shapely",
+    "triangle",          # constrained Delaunay (TIN rebuilds)
+    "pyproj",
+    # point clouds / rasters
+    "laspy[lazrs]",
+    "rasterio",          # GeoTIFF orthos
+    # CAD / surfaces
+    "ezdxf",
+    # plotting / images
+    "matplotlib",
+    "pillow",
+    # PDF (prefer pymupdf for new code)
+    "pymupdf",
+    "pypdf",
+    "pdfplumber",
+    "pypdfium2",
+    "pikepdf",
+    # office
+    "openpyxl",
+    "python-docx",
+    # pdf extractor (LLM table reading)
+    "anthropic",
+    "openai",
+    # tbc-macros training / experiments
+    "scikit-learn",
+    # tests
+    "pytest",
+]
+
+[tool.uv]
+package = false
+# Pinned on purpose. uv writes its own small launcher as .venv\Scripts\python.exe; a brand-new uv release makes a
+# brand-new launcher that Defender ASR ("block low-prevalence executables") blocks on fresh PCs (2026-11-16).
+# Only move this to a uv version that has been out a few weeks, and bump it on every PC at the same time.
+required-version = "==0.12.16"
+
+[tool.uv.sources]
+rxlkit = { path = "rxlkit", editable = true }
+sheetwrap = { path = "sheetwrap", editable = true }
+surfpatch = { path = "surfpatch", editable = true }
