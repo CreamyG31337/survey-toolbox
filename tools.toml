@@ -16,56 +16,56 @@ status = "active"
 [surfpatch]
 dir = "surfpatch"
 repo = "https://github.com/CreamyG31337/surfpatch.git"
-ref = "b547f83"
+ref = "346aaf0"
 tests = "tests"
 status = "active"
 
 [sheetwrap]
 dir = "sheetwrap"
 repo = "https://github.com/CreamyG31337/sheetwrap.git"
-ref = "05246a6"
+ref = "d54e6af"
 tests = "tests"
 status = "active"
 
 [file-finder]
 dir = "file-finder"
 repo = "https://github.com/CreamyG31337/landxml-survey-index.git"
-ref = "a0f9964"
+ref = "8979139"
 tests = "tests"
 status = "active"
 
 [check-georef]
 dir = "check georef"
 repo = "https://github.com/CreamyG31337/check-georef.git"
-ref = "f1babbf"
+ref = "98fbd2a"
 tests = "tests"
 status = "active"
 
 [pdf-extractor]
 dir = "pdf extractor"
 repo = "https://github.com/CreamyG31337/pdf-extractor.git"
-ref = "470da61"
+ref = "f0697a8"
 tests = ""
 status = "active"
 
 [pdf-compress]
 dir = "pdf-compress"
 repo = "https://github.com/CreamyG31337/pdf-compress.git"
-ref = "e0f14b2"
+ref = "8afc97e"
 tests = "tests"
 status = "active"
 
 [pnez-dedupe]
 dir = "Deduplicate csv"
 repo = "https://github.com/CreamyG31337/pnez-dedupe.git"
-ref = "4f07e23"
+ref = "8c621f1"
 tests = "tests"
 status = "active"
 
 [tbc-raster-dedup]
 dir = "tbc-raster-dedup"
 repo = "https://github.com/CreamyG31337/tbc-raster-dedup.git"
-ref = "89edf8c"
+ref = "36ddcd0"
 tests = "tests"
 status = "active"
 
@@ -79,13 +79,20 @@ status = "active"
 [sync-datacollector]
 dir = "sync datacollector"
 repo = "https://github.com/CreamyG31337/sync-datacollector.git"
-ref = "173b055"
+ref = "7c011dd"
 tests = ""
 status = "active"
 
 [cloud-inpaint]
 dir = "cloud-inpaint"
 repo = "https://github.com/CreamyG31337/cloud-inpaint.git"
-ref = "d4f4b4b"
+ref = "e236df7"
+tests = "tests"
+status = "active"
+
+[liftdraft]
+dir = "liftdraft"
+repo = "https://github.com/CreamyG31337/liftdraft.git"
+ref = "f5da897"
 tests = "tests"
 status = "active"

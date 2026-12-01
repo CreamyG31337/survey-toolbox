@@ -24,6 +24,7 @@ dependencies = [
     "sheetwrap",
     "surfpatch",
     "cloud-inpaint",
+    "liftdraft",
     # numerics / geometry
     "numpy",
     "scipy",
@@ -68,3 +69,4 @@ rxlkit = { path = "rxlkit", editable = true }
 sheetwrap = { path = "sheetwrap", editable = true }
 surfpatch = { path = "surfpatch", editable = true }
 cloud-inpaint = { path = "cloud-inpaint", editable = true }
+liftdraft = { path = "liftdraft", editable = true }
