@@ -16,7 +16,7 @@ status = "active"
 [surfpatch]
 dir = "surfpatch"
 repo = "https://github.com/CreamyG31337/surfpatch.git"
-ref = "346aaf0"
+ref = "f7b8010"
 tests = "tests"
 status = "active"
 
@@ -72,7 +72,7 @@ status = "active"
 [tbc-macros]
 dir = "tbc-macros"
 repo = "https://github.com/CreamyG31337/tbc-macros.git"
-ref = "761a0e7"
+ref = "4245d7b"
 tests = "tests/test_synthetic.py"
 status = "active"
 
